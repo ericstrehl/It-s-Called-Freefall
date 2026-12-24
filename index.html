@@ -52,7 +52,20 @@
       white-space: pre;
       overflow-x: auto;
     }
+    .dedication {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #b45309; /* warm amber on light paper theme */
+  margin: 0.35rem 0 0;
+  letter-spacing: 0.01em;
+}
 
+/* If your dark mode uses a class like .dark or [data-theme="dark"] */
+.dark .dedication,
+[data-theme="dark"] .dedication {
+  color: #fbbf24;
+}
     .tab-line-label {
       font-weight: 700;
       user-select: none;
@@ -160,6 +173,7 @@
           <h1 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight">
             It's Called: Freefall
           </h1>
+<p class="dedication">I'm going to love you forever, Arielle.</p>
           <p class="font-mono text-sm sm:text-base text-paper-accent dark:text-studio-accent font-bold mt-1">
             by Rainbow Kitten Surprise
           </p>
