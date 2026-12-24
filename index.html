@@ -31,9 +31,7 @@
       --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -45,12 +43,8 @@
       transition: background 0.2s ease, color 0.2s ease;
     }
 
-    .container {
-      max-width: 980px;
-      margin: 0 auto;
-    }
+    .container { max-width: 980px; margin: 0 auto; }
 
-    /* Header / Title Block */
     header {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -84,15 +78,9 @@
       letter-spacing: 0.01em;
     }
 
-    [data-theme="dark"] .dedication {
-      color: #fbbf24;
-    }
+    [data-theme="dark"] .dedication { color: #fbbf24; }
 
-    .artist {
-      margin: 0.65rem 0 0;
-      font-size: 1.05rem;
-      color: var(--muted);
-    }
+    .artist { margin: 0.65rem 0 0; font-size: 1.05rem; color: var(--muted); }
 
     .meta-grid {
       display: grid;
@@ -112,20 +100,9 @@
       color: var(--muted);
     }
 
-    .meta-item strong {
-      font-weight: 600;
-    }
+    .meta-item a { color: var(--accent); text-decoration: none; }
+    .meta-item a:hover { text-decoration: underline; }
 
-    .meta-item a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .meta-item a:hover {
-      text-decoration: underline;
-    }
-
-    /* Toolbar Controls */
     .toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -142,15 +119,8 @@
       box-shadow: var(--shadow);
     }
 
-    .toolbar-group {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-
-    .toolbar-spacer {
-      flex: 1;
-    }
+    .toolbar-group { display: flex; align-items: center; gap: 0.4rem; }
+    .toolbar-spacer { flex: 1; }
 
     button {
       font-family: inherit;
@@ -161,39 +131,15 @@
       background: var(--surface-alt);
       color: var(--text);
       cursor: pointer;
-      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    button:hover {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
+    button:hover { border-color: var(--accent); background: var(--accent-soft); }
+    button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    [data-theme="dark"] button.active { color: #151412; }
 
-    button.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
+    .speed-control { display: flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; color: var(--muted); }
+    input[type="range"] { width: 90px; accent-color: var(--accent); }
 
-    [data-theme="dark"] button.active {
-      color: #151412;
-    }
-
-    .speed-control {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    input[type="range"] {
-      width: 90px;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    /* Main Grid: Video + Legend */
     .top-grid {
       display: grid;
       grid-template-columns: 1.35fr 1fr;
@@ -202,12 +148,8 @@
     }
 
     @media (max-width: 780px) {
-      .top-grid {
-        grid-template-columns: 1fr;
-      }
-      .toolbar {
-        position: static;
-      }
+      .top-grid { grid-template-columns: 1fr; }
+      .toolbar { position: static; }
     }
 
     .card {
@@ -237,29 +179,11 @@
       background: #000;
     }
 
-    .video-wrap iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+    .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-    .legend-list {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      font-size: 0.88rem;
-    }
-
-    .legend-list li {
-      padding: 0.35rem 0;
-      border-bottom: 1px dotted var(--border);
-    }
-
-    .legend-list li:last-child {
-      border-bottom: 0;
-    }
+    .legend-list { margin: 0; padding: 0; list-style: none; font-size: 0.88rem; }
+    .legend-list li { padding: 0.35rem 0; border-bottom: 1px dotted var(--border); }
+    .legend-list li:last-child { border-bottom: 0; }
 
     .badge {
       display: inline-block;
@@ -271,14 +195,7 @@
       margin-right: 0.35rem;
     }
 
-    /* Chords Section */
-    .chords-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-      justify-content: flex-start;
-    }
-
+    .chords-row { display: flex; flex-wrap: wrap; gap: 0.9rem; }
     .chord-btn {
       display: flex;
       flex-direction: column;
@@ -288,31 +205,12 @@
       border-radius: 6px;
       padding: 0.65rem 0.85rem;
       min-width: 102px;
-      cursor: pointer;
     }
+    .chord-btn.selected { border-color: var(--accent); background: var(--accent-soft); }
+    .chord-name { font-size: 1rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .chord-note { margin-top: 0.85rem; font-size: 0.86rem; color: var(--muted); }
 
-    .chord-btn.selected {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .chord-name {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 0.25rem;
-    }
-
-    .chord-note {
-      margin-top: 0.85rem;
-      font-size: 0.86rem;
-      color: var(--muted);
-    }
-
-    /* Tab Sheet */
-    .tab-section {
-      margin-top: 1.25rem;
-    }
-
+    .tab-section { margin-top: 1.25rem; }
     .tab-pre {
       margin: 0;
       padding: 1.25rem;
@@ -324,25 +222,11 @@
       line-height: 1.6;
       white-space: pre;
     }
+    .section-label { color: var(--accent); font-weight: 700; }
 
-    .section-label {
-      color: var(--accent);
-      font-weight: 700;
-    }
+    footer { margin-top: 1.5rem; text-align: center; font-size: 0.82rem; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
 
-    footer {
-      margin-top: 1.5rem;
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    /* Toast */
     .toast {
       position: fixed;
       bottom: 1.25rem;
@@ -358,37 +242,14 @@
       transition: opacity 0.2s ease, transform 0.2s ease;
       z-index: 50;
     }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Print Styles */
     @media print {
-      body {
-        background: #fff;
-        color: #000;
-        padding: 0;
-      }
-      .toolbar,
-      .video-card,
-      .toast {
-        display: none !important;
-      }
-      .top-grid {
-        grid-template-columns: 1fr;
-      }
-      header,
-      .card,
-      .tab-pre {
-        box-shadow: none;
-        border-color: #bbb;
-        background: #fff;
-      }
-      .dedication {
-        color: #444;
-      }
+      body { background: #fff; color: #000; padding: 0; }
+      .toolbar, .video-card, .toast { display: none !important; }
+      .top-grid { grid-template-columns: 1fr; }
+      header, .card, .tab-pre { box-shadow: none; border-color: #bbb; background: #fff; }
+      .dedication { color: #444; }
     }
   </style>
 </head>
@@ -397,31 +258,17 @@
     <header>
       <div class="eyebrow">Classic Ukulele Tablature Sheet</div>
       <h1>It's Called: Freefall</h1>
-      <p class="dedication">I'm going to love you forever, Arielle.</p>
+      <p class="dedication">I'm going to love you forever.</p>
       <p class="artist">by Rainbow Kitten Surprise</p>
 
       <div class="meta-grid">
-        <div class="meta-item">
-          <span>Album</span>
-          <strong>How to: Friend, Love, Freefall</strong>
-        </div>
-        <div class="meta-item">
-          <span>Instrument</span>
-          <strong>Ukulele (Standard)</strong>
-        </div>
-        <div class="meta-item">
-          <span>Tuning</span>
-          <strong>G4 C4 E4 A4</strong>
-        </div>
-        <div class="meta-item">
-          <span>Capo</span>
-          <strong>None</strong>
-        </div>
+        <div class="meta-item"><span>Album</span><strong>How to: Friend, Love, Freefall</strong></div>
+        <div class="meta-item"><span>Instrument</span><strong>Ukulele (Standard)</strong></div>
+        <div class="meta-item"><span>Tuning</span><strong>G4 C4 E4 A4</strong></div>
+        <div class="meta-item"><span>Capo</span><strong>None</strong></div>
         <div class="meta-item">
           <span>Tutorial Source</span>
-          <a href="https://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer">
-            Snowdrop Easy Ukulele Tabs
-          </a>
+          <a href="https://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer">Snowdrop Easy Ukulele Tabs</a>
         </div>
       </div>
     </header>
@@ -431,18 +278,13 @@
         <button id="fontDown" type="button" title="Decrease tab font size">A-</button>
         <button id="fontUp" type="button" title="Increase tab font size">A+</button>
       </div>
-
       <div class="toolbar-group">
         <button id="scrollToggle" type="button">Auto-Scroll</button>
         <label class="speed-control" for="scrollSpeed">
-          Slow
-          <input id="scrollSpeed" type="range" min="1" max="10" value="3" />
-          Rapid
+          Slow <input id="scrollSpeed" type="range" min="1" max="10" value="3" /> Rapid
         </label>
       </div>
-
       <div class="toolbar-spacer"></div>
-
       <div class="toolbar-group">
         <button id="themeToggle" type="button">Dark Studio</button>
         <button id="copyTab" type="button">Copy Raw Tab</button>
@@ -466,11 +308,11 @@
       <section class="card">
         <h2>Tab Key &amp; Legend</h2>
         <ul class="legend-list">
-          <li><span class="badge">G4–A4</span> Bottom line is the G4 string; top line is A4.</li>
-          <li><span class="badge">0</span> Play the open string (no fret pressed).</li>
-          <li><span class="badge">1–12</span> Fret number to press on the indicated string.</li>
-          <li><span class="badge">( )</span> Let the previous note ring out cleanly.</li>
-          <li><span class="badge">│</span> Bar line separating musical measures.</li>
+          <li><span class="badge">G4–A4</span> Bottom line is G4; top line is A4.</li>
+          <li><span class="badge">0</span> Open string (no fret pressed).</li>
+          <li><span class="badge">1–12</span> Fret number on the indicated string.</li>
+          <li><span class="badge">( )</span> Let the previous note ring out.</li>
+          <li><span class="badge">│</span> Bar line separating measures.</li>
         </ul>
       </section>
     </div>
@@ -478,33 +320,138 @@
     <section class="card">
       <h2>Common Chord Shapes (Click to inspect)</h2>
       <div class="chords-row" id="chordsRow"></div>
-      <div class="chord-note" id="chordNote">
-        Select a chord diagram above to see the fret numbers (G-C-E-A order).
-      </div>
+      <div class="chord-note" id="chordNote">Select a chord diagram above to see the fret numbers (G-C-E-A order).</div>
     </section>
 
     <section class="card tab-section">
-      <h2>Tablature</h2>
-      <pre class="tab-pre" id="tabContent"><span class="section-label">[Intro &amp; Follow-Along Note]</span>
-Follow the on-screen fret numbers in the embedded Snowdrop Easy Ukulele Tabs
-video above while using the standard G4-C4-E4-A4 orientation below:
-
-<span class="section-label">[Blank Reference Staff — G4 C4 E4 A4]</span>
+      <h2>Tablature (Transcribed from Video)</h2>
+      <pre class="tab-pre" id="tabContent"><span class="section-label">[start to finish]</span>
 A |--------------------------------|--------------------------------|
+E |---------3-3-3-3--------3-------|----------3-3-3-3---------3-----|
+C |--3--3-3---------3-3-3------3---|-(3)--3-3---------3-3-3---------|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|--------------------------------|
+E |--------3-3-3-------3-----------|-----------3---3---3------------|
+C |--3-3-3-------3-3-3----3--------|--(3)-3--3---3---3---3----------|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|--------------------------------|
+E |------3--3-3--------3-----------|----------3-3-3-----------3-----|
+C |--3-3--------3-3-3-----3--------|-(3)-3--3---------3-3-3-----3-3-|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|--------------------------------|
+E |----------3-3-3-----------3-----|---------3-3--3--------3--3-----|
+C |-(3)-3--3---------3-3-3---------|-3-3-3-3--------3-3--3----------|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|--------------------------------|
+E |--3----4-3-----4-3-----4-3-----4|-3---4-3-3----4-3-3---4-3----4--|
+C |--------------------------------|--------------------------------|
+G |-----3------3-------3-------3---|---3-------3--------3------3----|
+
+A |--------------------------------|--------------------------------|
+E |--3----4-3-----4-3-----4-3-----4|-3----4-3-----4-3-----4-3----1--|
+C |--------------------------------|--------------------------------|
+G |-----3------3-------3-------3---|---3-------3--------3------3----|
+
+A |--------------1-----------------|--------------1-----------------|
+E |---------1-------------1--------|---------1-------------1--------|
+C |--------------------------------|--------------------------------|
+G |-0---0-----0----1--0------------|-0---0-----0----1--0------------|
+
+A |-1-1-1-1-----------1------------|-(1)--1--1----------------------|
+E |-------------1-1----------------|-----------------1----1---------|
+C |--------------------------------|------------------------3--0--3-|
+G |---------0----------------------|-----------0--0----0------------|
+
+A |--------------------------------|--------------------------------|
+E |-----------------3----1---------|-----------3---1----------------|
+C |-(3)---------------------3------|------------------3--0----------|
+G |-------3-3-3-3------------------|---3-3-3-3----------------------|
+
+A |--------------------------------|--1-----------------------------|
 E |--------------------------------|--------------------------------|
+C |------------------0-------------|--------------------------------|
+G |-------3--0---------------------|-----0--------------------------|
+
+A |-6--6-6-10-10--------------10---|----------10-10---------------10|
+E |-------------11-11-11-11-11--1--|-(11)-11-------11-11-11-11-11---|
 C |--------------------------------|--------------------------------|
 G |--------------------------------|--------------------------------|
 
-<span class="section-label">[Chord Progression Reference]</span>
-  C                Am               F                G
-A |--3----3--------|----------------|----------------|----2----2------|
-E |--0----0--------|----------------|--1----1--------|--3----3--------|
-C |--0----0--------|--0----0--------|--0----0--------|--2----2--------|
-G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
+A |------------10----------------10|-------10--------------10-------|
+E |-11-11-11-11--11-11-11-11-11--11|-11-11----11--11--11-11---11----|
+C |--------------------------------|--------------------------------|
+G |--------------------------------|--------------------------------|
 
-<span class="section-label">[Quick Strumming Idea]</span>
-  Pattern: D - D U - U D U   (steady, slightly swung feel)
-  Tip: Let notes marked with ( ) ring out between transitions.</pre>
+A |---------10--10-10------10------|------------10-10-10-10---------|
+E |-11-11-11---------11-11---------|-11-11-11-11-----------11-11----|
+C |--------------------------------|--------------------------------|
+G |--------------------------------|-----------------------------10-|
+
+A |----------10--------------------|-10-10-10-------10--------------|
+E |-11-11-11---11------------------|---------------8-------8--------|
+C |---------------12---10-12-10----|--------------------------------|
+G |--------------------------------|---------10-10-----10-----------|
+
+A |-8------------------------------|------1-1-1-1-------------------|
+E |-----8-------------3--1---------|-(1)---------------1------------|
+C |---------3----------------------|----------------------3--0------|
+G |-----------3-3-3-3--------------|---------------0----------------|
+
+A |--------------------------------|------1-------------------------|
+E |--------------------------------|--------------------------------|
+C |---------------------0----------|--------------------------------|
+G |--3---0-------------------------|----------0---------------------|
+
+A |-6--6-6-10-10--------------10---|----------10---10---------------|
+E |-------------11-11-11-11-11-----|--11--11-----11------11---------|
+C |--------------------------------|--------------------------------|
+G |--------------------------------|--------------------------------|
+
+A |----------10------10----10------|-10----10------10----10---------|
+E |--11--11-----11-11---11---11----|----11----11-11---11------------|
+C |--------------------------------|--------------------------------|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|---10--10--10-------------------|
+E |--11--11-----11------11--11-11--|--------------------------------|
+C |----12-----12------12-----------|-10--10--10--10----10--10-10----|
+G |--------------------------------|--------------------------------|
+
+A |--------------------------------|------------------1-------------|
+E |--8-----------11----11----------|---11---------------------------|
+C |--------10-10----12-------------|--------------------------------|
+G |-----------------------0--------|------0-----0-0-0----0----------|
+
+A |-------1-----1--1--1------------|---------1--1--1----------------|
+E |--1-----------------------1-----|-(1)-------------------1--------|
+C |--------------------------------|----------------------------0---|
+G |----------0-----------0---------|------0------------0------------|
+
+A |-------1------------------------|----------1---------------------|
+E |--------------------------------|--------------------------------|
+C |-----------------0--------------|--------------------------------|
+G |----------0---------------------|------------0-------------------|
+
+A |--------1--1--1-----------------|---------1--1--1----------------|
+E |-----------------------1--------|----------------------1---------|
+C |--------------------------------|----------------------------3---|
+G |-----0-----------0--------------|------0------------0------------|
+
+A |--------------------------------|--------6--6------6--6-6--------|
+E |----------------1---------------|----------------6---------6-----|
+C |-------3--0--3----3----3--------|-(3)--3-------------------------|
+G |--0--0--------------------------|--------------5-----------------|
+
+A |--------8----8-----8-10---------|-------8--6------6--6-6--------|
+E |--4--4--------------------------|----------------6---------6-----|
+C |----------8----8----------------|-5--5-------------------------|
+G |--------------------------------|--------------5-----------------|
+        
+</pre>
     </section>
 
     <footer>
@@ -516,7 +463,6 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
   <div class="toast" id="toast" role="status" aria-live="polite">Raw tab copied to clipboard</div>
 
   <script>
-    // Chord definitions in G-C-E-A order
     const chords = [
       { name: "C",  frets: [0, 0, 0, 3], fingers: "Ring finger on A string, 3rd fret" },
       { name: "Am", frets: [2, 0, 0, 0], fingers: "Middle finger on G string, 2nd fret" },
@@ -526,42 +472,31 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
     ];
 
     function buildChordSVG(frets) {
-      const w = 72;
-      const h = 84;
-      const padX = 12;
-      const padY = 14;
+      const w = 72, h = 84, padX = 12, padY = 14;
       const stringGap = (w - padX * 2) / 3;
       const fretGap = (h - padY * 2) / 4;
-
       let lines = "";
-      // Horizontal fret lines (nut thicker)
       for (let f = 0; f <= 4; f++) {
         const y = padY + f * fretGap;
-        const sw = f === 0 ? 3.5 : 1.2;
-        lines += `<line x1="${padX}" y1="${y}" x2="${w - padX}" y2="${y}" stroke="currentColor" stroke-width="${sw}" />`;
+        lines += `<line x1="${padX}" y1="${y}" x2="${w - padX}" y2="${y}" stroke="currentColor" stroke-width="${f === 0 ? 3.5 : 1.2}" />`;
       }
-      // Vertical strings
       for (let s = 0; s < 4; s++) {
         const x = padX + s * stringGap;
         lines += `<line x1="${x}" y1="${padY}" x2="${x}" y2="${h - padY}" stroke="currentColor" stroke-width="1.2" opacity="0.85" />`;
       }
-      // Dots / open markers
       frets.forEach((fret, s) => {
         const x = padX + s * stringGap;
         if (fret === 0) {
           lines += `<circle cx="${x}" cy="${padY - 7}" r="3" fill="none" stroke="currentColor" stroke-width="1.2" />`;
         } else {
-          const y = padY + (fret - 0.5) * fretGap;
-          lines += `<circle cx="${x}" cy="${y}" r="4.8" fill="var(--accent)" />`;
+          lines += `<circle cx="${x}" cy="${padY + (fret - 0.5) * fretGap}" r="4.8" fill="var(--accent)" />`;
         }
       });
-
       return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${lines}</svg>`;
     }
 
     const chordsRow = document.getElementById("chordsRow");
     const chordNote = document.getElementById("chordNote");
-
     chords.forEach((chord) => {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -575,7 +510,6 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
       chordsRow.appendChild(btn);
     });
 
-    // Font size controls
     const tabContent = document.getElementById("tabContent");
     let fontSize = 15;
     document.getElementById("fontDown").addEventListener("click", () => {
@@ -587,7 +521,6 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
       tabContent.style.fontSize = fontSize + "px";
     });
 
-    // Theme toggle
     const root = document.documentElement;
     const themeToggle = document.getElementById("themeToggle");
     themeToggle.addEventListener("click", () => {
@@ -596,40 +529,24 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
       themeToggle.textContent = isDark ? "Dark Studio" : "Paper Theme";
     });
 
-    // Auto-scroll
-    let scrolling = false;
-    let scrollTimer = null;
+    let scrolling = false, scrollTimer = null;
     const scrollToggle = document.getElementById("scrollToggle");
     const scrollSpeed = document.getElementById("scrollSpeed");
-
     function startScroll() {
       stopScroll();
-      const speedVal = Number(scrollSpeed.value);
-      scrollTimer = setInterval(() => {
-        window.scrollBy(0, speedVal * 0.45);
-      }, 24);
+      scrollTimer = setInterval(() => window.scrollBy(0, Number(scrollSpeed.value) * 0.45), 24);
     }
-
     function stopScroll() {
-      if (scrollTimer) {
-        clearInterval(scrollTimer);
-        scrollTimer = null;
-      }
+      if (scrollTimer) { clearInterval(scrollTimer); scrollTimer = null; }
     }
-
     scrollToggle.addEventListener("click", () => {
       scrolling = !scrolling;
       scrollToggle.classList.toggle("active", scrolling);
       scrollToggle.textContent = scrolling ? "Pause Scroll" : "Auto-Scroll";
-      if (scrolling) startScroll();
-      else stopScroll();
+      if (scrolling) startScroll(); else stopScroll();
     });
+    scrollSpeed.addEventListener("input", () => { if (scrolling) startScroll(); });
 
-    scrollSpeed.addEventListener("input", () => {
-      if (scrolling) startScroll();
-    });
-
-    // Copy raw tab
     const toast = document.getElementById("toast");
     let toastTimer = null;
     function showToast(msg) {
@@ -638,7 +555,6 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
       clearTimeout(toastTimer);
       toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
     }
-
     document.getElementById("copyTab").addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(tabContent.innerText);
@@ -647,8 +563,6 @@ G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
         showToast("Could not copy automatically");
       }
     });
-
-    // Print
     document.getElementById("printPage").addEventListener("click", () => window.print());
   </script>
 </body>
