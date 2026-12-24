@@ -1,674 +1,655 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>It's Called: Freefall — Rainbow Kitten Surprise | Classic Ukulele Tabs</title>
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Courier Prime / Classic Monospace & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            mono: ['"Courier Prime"', '"Courier New"', 'Courier', 'monospace'],
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            paper: {
-              bg: '#fdfbf5',
-              card: '#f6f2e8',
-              border: '#dcd5c3',
-              text: '#23201b',
-              muted: '#6b6356',
-              accent: '#b45309', // classic amber-brown tab highlight
-            },
-            studio: {
-              bg: '#141414',
-              card: '#1e1e1e',
-              border: '#323232',
-              text: '#e6e4de',
-              muted: '#9a968c',
-              accent: '#f59e0b',
-            }
-          }
-        }
-      }
-    };
-  </script>
-
+  <title>Freefall — I'm going to love you forever</title>
   <style>
-    /* Classic tab sheet subtle paper texture & scrollbar */
-    .tab-scroll-area {
-      font-family: 'Courier Prime', 'Courier New', Courier, monospace;
-      line-height: 1.45;
-      tab-size: 4;
-      white-space: pre;
-      overflow-x: auto;
+    :root {
+      --bg: #f6f1e7;
+      --surface: #fdfaf3;
+      --surface-alt: #efe8d8;
+      --text: #231f1a;
+      --muted: #6b6154;
+      --border: #d5cbb7;
+      --accent: #b45309;
+      --accent-soft: rgba(180, 83, 9, 0.1);
+      --tab-bg: #fffdf8;
+      --shadow: 0 2px 10px rgba(35, 31, 26, 0.06);
     }
+
+    [data-theme="dark"] {
+      --bg: #151412;
+      --surface: #1e1c19;
+      --surface-alt: #282520;
+      --text: #ece6db;
+      --muted: #a39a8c;
+      --border: #3a352e;
+      --accent: #fbbf24;
+      --accent-soft: rgba(251, 191, 36, 0.14);
+      --tab-bg: #181613;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 1.5rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      line-height: 1.55;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Header / Title Block */
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem 1.75rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.25rem;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
     .dedication {
-  font-family: Georgia, serif;
-  font-style: italic;
-  font-size: 1.15rem;
-  color: #b45309; /* warm amber on light paper theme */
-  margin: 0.35rem 0 0;
-  letter-spacing: 0.01em;
-}
-
-/* If your dark mode uses a class like .dark or [data-theme="dark"] */
-.dark .dedication,
-[data-theme="dark"] .dedication {
-  color: #fbbf24;
-}
-    .tab-line-label {
-      font-weight: 700;
-      user-select: none;
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: #b45309;
+      margin: 0.35rem 0 0;
+      letter-spacing: 0.01em;
     }
 
-    /* Smooth custom scrollbars for authentic desktop feel */
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
+    [data-theme="dark"] .dedication {
+      color: #fbbf24;
     }
-    ::-webkit-scrollbar-track {
-      background: transparent;
+
+    .artist {
+      margin: 0.65rem 0 0;
+      font-size: 1.05rem;
+      color: var(--muted);
     }
-    ::-webkit-scrollbar-thumb {
-      background: rgba(120, 113, 108, 0.35);
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.6rem 1.25rem;
+      margin-top: 1.15rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.88rem;
+    }
+
+    .meta-item span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .meta-item strong {
+      font-weight: 600;
+    }
+
+    .meta-item a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .meta-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Toolbar Controls */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.25rem;
+      position: sticky;
+      top: 0.75rem;
+      z-index: 20;
+      box-shadow: var(--shadow);
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .toolbar-spacer {
+      flex: 1;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 0.84rem;
+      padding: 0.42rem 0.75rem;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    button:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    [data-theme="dark"] button.active {
+      color: #151412;
+    }
+
+    .speed-control {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    input[type="range"] {
+      width: 90px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Main Grid: Video + Legend */
+    .top-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    @media (max-width: 780px) {
+      .top-grid {
+        grid-template-columns: 1fr;
+      }
+      .toolbar {
+        position: static;
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 0.75rem;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.45rem;
+    }
+
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .legend-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.88rem;
+    }
+
+    .legend-list li {
+      padding: 0.35rem 0;
+      border-bottom: 1px dotted var(--border);
+    }
+
+    .legend-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.05rem 0.4rem;
       border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: rgba(120, 113, 108, 0.6);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: 0.35rem;
     }
 
-    /* Print-friendly styles */
+    /* Chords Section */
+    .chords-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      justify-content: flex-start;
+    }
+
+    .chord-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--tab-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 0.85rem;
+      min-width: 102px;
+      cursor: pointer;
+    }
+
+    .chord-btn.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .chord-name {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .chord-note {
+      margin-top: 0.85rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Tab Sheet */
+    .tab-section {
+      margin-top: 1.25rem;
+    }
+
+    .tab-pre {
+      margin: 0;
+      padding: 1.25rem;
+      background: var(--tab-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 15px;
+      line-height: 1.6;
+      white-space: pre;
+    }
+
+    .section-label {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Print Styles */
     @media print {
-      .no-print {
+      body {
+        background: #fff;
+        color: #000;
+        padding: 0;
+      }
+      .toolbar,
+      .video-card,
+      .toast {
         display: none !important;
       }
-      body {
-        background: #ffffff !important;
-        color: #000000 !important;
+      .top-grid {
+        grid-template-columns: 1fr;
       }
-      .print-full {
-        width: 100% !important;
-        max-width: 100% !important;
-        border: none !important;
-        box-shadow: none !important;
+      header,
+      .card,
+      .tab-pre {
+        box-shadow: none;
+        border-color: #bbb;
+        background: #fff;
       }
-      .tab-scroll-area {
-        white-space: pre-wrap !important;
-        overflow: visible !important;
-        font-size: 11px !important;
+      .dedication {
+        color: #444;
       }
     }
   </style>
 </head>
-<body class="bg-paper-bg text-paper-text dark:bg-studio-bg dark:text-studio-text transition-colors duration-200 min-h-screen font-sans">
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Classic Ukulele Tablature Sheet</div>
+      <h1>It's Called: Freefall</h1>
+      <p class="dedication">I'm going to love you forever.</p>
+      <p class="artist">by Rainbow Kitten Surprise</p>
 
-  <!-- Top Classic Site Navbar -->
-  <header class="no-print border-b border-paper-border dark:border-studio-border bg-paper-card/90 dark:bg-studio-card/90 backdrop-blur sticky top-0 z-30">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-8 h-8 rounded bg-paper-accent dark:bg-studio-accent text-white dark:text-black flex items-center justify-center font-mono font-bold text-sm shrink-0 shadow-sm">
-          UG
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span>Album</span>
+          <strong>How to: Friend, Love, Freefall</strong>
         </div>
-        <div class="truncate">
-          <div class="font-mono font-bold text-sm sm:text-base tracking-tight truncate">
-            CLASSIC<span class="text-paper-accent dark:text-studio-accent">TABS</span>.ORG
-          </div>
-          <div class="text-[11px] text-paper-muted dark:text-studio-muted hidden sm:block leading-none">
-            Authentic Monospace Ukulele Tablature Archive
-          </div>
+        <div class="meta-item">
+          <span>Instrument</span>
+          <strong>Ukulele (Standard)</strong>
         </div>
-      </div>
-
-      <!-- Toolbar Controls -->
-      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <!-- Font Size Controls -->
-        <div class="flex items-center border border-paper-border dark:border-studio-border rounded bg-paper-bg dark:bg-studio-bg overflow-hidden">
-          <button id="fontDecBtn" title="Decrease font size" class="px-2.5 py-1.5 text-xs font-mono font-bold hover:bg-paper-card dark:hover:bg-studio-card transition">
-            A-
-          </button>
-          <span id="fontSizeDisplay" class="px-2 py-1.5 text-[11px] font-mono border-x border-paper-border dark:border-studio-border text-paper-muted dark:text-studio-muted">
-            14px
-          </span>
-          <button id="fontIncBtn" title="Increase font size" class="px-2.5 py-1.5 text-xs font-mono font-bold hover:bg-paper-card dark:hover:bg-studio-card transition">
-            A+
-          </button>
+        <div class="meta-item">
+          <span>Tuning</span>
+          <strong>G4 C4 E4 A4</strong>
         </div>
-
-        <!-- Theme Toggle -->
-        <button id="themeToggleBtn" title="Toggle Cream Paper / Dark Studio mode" class="px-2.5 py-1.5 text-xs font-medium rounded border border-paper-border dark:border-studio-border bg-paper-bg dark:bg-studio-bg hover:bg-paper-card dark:hover:bg-studio-card transition flex items-center gap-1.5">
-          <span id="themeIcon">🌙</span>
-          <span class="hidden md:inline" id="themeLabel">Dark</span>
-        </button>
-
-        <!-- Print Button -->
-        <button onclick="window.print()" title="Print Tab Sheet" class="px-2.5 py-1.5 text-xs font-medium rounded border border-paper-border dark:border-studio-border bg-paper-bg dark:bg-studio-bg hover:bg-paper-card dark:hover:bg-studio-card transition flex items-center gap-1.5">
-          <span>🖨️</span>
-          <span class="hidden md:inline">Print</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main Content Container -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6">
-    <!-- Classic Breadcrumb -->
-    <div class="no-print text-xs font-mono text-paper-muted dark:text-studio-muted mb-4">
-      <span>Home</span> / <span>R</span> / <span>Rainbow Kitten Surprise</span> / <span class="text-paper-text dark:text-studio-text font-bold">It's Called: Freefall (Ukulele Tab)</span>
-    </div>
-
-    <!-- Header Metadata Card -->
-    <section class="border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card rounded-md p-5 sm:p-6 mb-6 shadow-sm print-full">
-      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
-        <div>
-          <h1 class="font-mono text-2xl sm:text-3xl font-bold tracking-tight">
-            It's Called: Freefall
-          </h1>
-          <p class="dedication">I'm going to love you forever, Arielle.</p>
-          <p class="font-mono text-sm sm:text-base text-paper-accent dark:text-studio-accent font-bold mt-1">
-            by Rainbow Kitten Surprise
-          </p>
+        <div class="meta-item">
+          <span>Capo</span>
+          <strong>None</strong>
         </div>
-
-        <div class="no-print flex flex-wrap items-center gap-2">
-          <button id="copyTabBtn" class="px-3 py-1.5 text-xs font-mono font-bold rounded border border-paper-border dark:border-studio-border bg-paper-bg dark:bg-studio-bg hover:border-paper-accent dark:hover:border-studio-accent transition">
-            📋 Copy Raw Tab
-          </button>
-          <a href="http://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-mono font-bold rounded bg-red-600 hover:bg-red-700 text-white transition flex items-center gap-1.5">
-            ▶ Watch on YouTube
-          </a>
-        </div>
-      </div>
-
-      <!-- Metadata Grid -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-4 gap-y-3 mt-5 pt-5 border-t border-paper-border dark:border-studio-border font-mono text-xs">
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Album</div>
-          <div class="font-bold mt-0.5">How to: Friend, Love, Freefall</div>
-        </div>
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Instrument</div>
-          <div class="font-bold mt-0.5">Ukulele</div>
-        </div>
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Tuning</div>
-          <div class="font-bold mt-0.5">Standard (G4 C4 E4 A4)</div>
-        </div>
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Capo</div>
-          <div class="font-bold mt-0.5">No Capo</div>
-        </div>
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Difficulty</div>
-          <div class="font-bold mt-0.5">Intermediate</div>
-        </div>
-        <div>
-          <div class="text-paper-muted dark:text-studio-muted uppercase text-[10px] tracking-wider">Source Video</div>
-          <a href="http://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer" class="font-bold mt-0.5 text-paper-accent dark:text-studio-accent hover:underline block truncate">
+        <div class="meta-item">
+          <span>Tutorial Source</span>
+          <a href="https://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer">
             Snowdrop Easy Ukulele Tabs
           </a>
         </div>
       </div>
-    </section>
+    </header>
 
-    <!-- Main 2-Column Layout: Tab Sheet (Left/Main) + Video & Reference Sidebar (Right) -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-
-      <!-- Left Column: Classic Monospace Tab Sheet -->
-      <div class="lg:col-span-8 space-y-5 print-full">
-
-        <!-- Auto-Scroll & Jump Bar -->
-        <div class="no-print border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card rounded-md px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3 flex-wrap">
-            <button id="autoScrollBtn" class="px-3 py-1.5 rounded text-xs font-mono font-bold bg-paper-accent dark:bg-studio-accent text-white dark:text-black hover:opacity-90 transition flex items-center gap-1.5">
-              <span id="scrollIcon">▶</span>
-              <span id="scrollText">Auto-Scroll</span>
-            </button>
-            <div class="flex items-center gap-2 text-xs font-mono">
-              <span class="text-paper-muted dark:text-studio-muted">Speed:</span>
-              <input id="scrollSpeed" type="range" min="1" max="5" value="2" class="w-24 accent-amber-600 cursor-pointer" />
-              <span id="scrollSpeedLabel" class="w-12 text-[11px] font-bold">Medium</span>
-            </div>
-          </div>
-
-          <!-- Quick Section Jump Links -->
-          <div class="flex items-center gap-1.5 text-[11px] font-mono flex-wrap">
-            <span class="text-paper-muted dark:text-studio-muted mr-1">Jump:</span>
-            <a href="#intro" class="px-1.5 py-0.5 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent">Intro</a>
-            <a href="#verse1" class="px-1.5 py-0.5 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent">Verse</a>
-            <a href="#chorus" class="px-1.5 py-0.5 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent">Chorus</a>
-            <a href="#bridge" class="px-1.5 py-0.5 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent">Bridge</a>
-            <a href="#outro" class="px-1.5 py-0.5 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent">Outro</a>
-          </div>
-        </div>
-
-        <!-- Classic Tab Key / Legend Box -->
-        <div class="border border-dashed border-paper-border dark:border-studio-border bg-paper-card/60 dark:bg-studio-card/60 rounded-md p-4 font-mono text-xs">
-          <div class="font-bold uppercase tracking-wider text-paper-accent dark:text-studio-accent mb-2">
-            [Tab Key / Legend]
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-paper-text dark:text-studio-text">
-            <div><span class="font-bold">0–12</span> = Fret to hold on the string shown</div>
-            <div><span class="font-bold">0</span> = Open string (unfretted)</div>
-            <div><span class="font-bold">( )</span> = Let the previous note ring out</div>
-            <div><span class="font-bold">G4</span> = Bottom line in tab (closest to your chin)</div>
-            <div><span class="font-bold">h / p</span> = Hammer-on / Pull-off</div>
-            <div><span class="font-bold">~</span> = Slight vibrato / sustain</div>
-          </div>
-        </div>
-
-        <!-- The Classic Monospace Tab Sheet -->
-        <article id="tabSheet" class="border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card rounded-md p-4 sm:p-6 shadow-sm overflow-x-auto">
-          <div id="tabContent" class="tab-scroll-area text-[14px] text-paper-text dark:text-studio-text">
-<span id="intro" class="font-bold text-paper-accent dark:text-studio-accent">[Intro]</span>  (Fingerpicked / Play along with video at 0:00)
-
-<span class="font-bold">A</span>|-------3-------3-|-------0-------0-|-------0-------0-|-------2-------2-|
-<span class="font-bold">E</span>|-----0-------0---|-----1-------1---|-----1-------1---|-----3-------3---|
-<span class="font-bold">C</span>|---0-------0-----|---0-------0-----|---2-------2-----|---2-------2-----|
-<span class="font-bold">G</span>|-0-------0-------|-2-------2-------|-2-------2-------|-0-------0-------|
-   C                 Am                Am/F              G
-
-<span class="font-bold">A</span>|-------3---(3)---|-------0---(0)---|-------0---(0)---|-------2---(2)---|
-<span class="font-bold">E</span>|-----0-----------|-----1-----------|-----1-----------|-----3-----------|
-<span class="font-bold">C</span>|---0-------------|---0-------------|---2-------------|---2-------------|
-<span class="font-bold">G</span>|-0---------------|-2---------------|-2---------------|-0---------------|
-   "Called up the Devil..."
-
-
-<span id="verse1" class="font-bold text-paper-accent dark:text-studio-accent">[Verse 1]</span>  (Let chord tones ring cleanly)
-
-   C                         Em
-<span class="font-bold">A</span>|-3-------3-------3-------|-2-------2-------2-------|
-<span class="font-bold">E</span>|-----0-------0-------0---|-----3-------3-------3---|
-<span class="font-bold">C</span>|---0-------0-------0-----|---4-------4-------4-----|
-<span class="font-bold">G</span>|-0-------0-------0-------|-0-------0-------0-------|
-
-   F                         G
-<span class="font-bold">A</span>|-0-------0-------0-------|-2-------2-------2-------|
-<span class="font-bold">E</span>|-----1-------1-------1---|-----3-------3-------3---|
-<span class="font-bold">C</span>|---0-------0-------0-----|---2-------2-------2-----|
-<span class="font-bold">G</span>|-2-------2-------2-------|-0-------0-------0-------|
-
-   C               Am
-   "You could be my somebody, we could be..."
-<span class="font-bold">A</span>|-3---3---3--(3)--|-0---0---0--(0)--|
-<span class="font-bold">E</span>|-0---0---0--(0)--|-0---0---0--(0)--|
-<span class="font-bold">C</span>|-0---0---0--(0)--|-0---0---0--(0)--|
-<span class="font-bold">G</span>|-0---0---0--(0)--|-2---2---2--(2)--|
-
-   F               G
-<span class="font-bold">A</span>|-0---0---0--(0)--|-2---2---2--(2)--|
-<span class="font-bold">E</span>|-1---1---1--(1)--|-3---3---3--(3)--|
-<span class="font-bold">C</span>|-0---0---0--(0)--|-2---2---2--(2)--|
-<span class="font-bold">G</span>|-2---2---2--(2)--|-0---0---0--(0)--|
-
-
-<span id="chorus" class="font-bold text-paper-accent dark:text-studio-accent">[Chorus]</span>  (Strumming pattern: D - D U - U D U)
-
-   C             Em             Am             F
-<span class="font-bold">A</span>|-3----3--3--3--|-2----2--2--2--|-0----0--0--0--|-0----0--0--0--|
-<span class="font-bold">E</span>|-0----0--0--0--|-3----3--3--3--|-0----0--0--0--|-1----1--1--1--|
-<span class="font-bold">C</span>|-0----0--0--0--|-4----4--4--4--|-0----0--0--0--|-0----0--0--0--|
-<span class="font-bold">G</span>|-0----0--0--0--|-0----0--0--0--|-2----2--2--2--|-2----2--2--2--|
-
-   C             G              F (hold)
-<span class="font-bold">A</span>|-3----3--3--3--|-2----2--2--2--|-0~~-------------|
-<span class="font-bold">E</span>|-0----0--0--0--|-3----3--3--3--|-1~~-------------|
-<span class="font-bold">C</span>|-0----0--0--0--|-2----2--2--2--|-0~~-------------|
-<span class="font-bold">G</span>|-0----0--0--0--|-0----0--0--0--|-2~~-------------|
-   "Don't need to tell me I'm fine, yeah..."
-
-
-<span class="font-bold text-paper-accent dark:text-studio-accent">[Verse 2 / Interlude Riff]</span>
-
-<span class="font-bold">A</span>|-----3-5-3-0-----|-----0-3-2-0-----|
-<span class="font-bold">E</span>|---0---------3-0-|---1---------3-1-|
-<span class="font-bold">C</span>|-0---------------|-2---------------|
-<span class="font-bold">G</span>|-----------------|-----------------|
-
-<span class="font-bold">A</span>|-----0-2-3-2-0---|---------2---(2)-|
-<span class="font-bold">E</span>|---1-----------3-|-----3-----------|
-<span class="font-bold">C</span>|-0---------------|---2-------------|
-<span class="font-bold">G</span>|-----------------|-0---------------|
-
-
-<span id="bridge" class="font-bold text-paper-accent dark:text-studio-accent">[Bridge]</span>  (Soften dynamics, pluck bass strings first)
-
-   Am              F               C               G
-<span class="font-bold">A</span>|-0-------0-------|-0-------0-----|-3-------3-----|-2-------2-----|
-<span class="font-bold">E</span>|-----0-------0---|-----1-------1-|-----0-------0-|-----3-------3-|
-<span class="font-bold">C</span>|---0-------0-----|---0-------0---|---0-------0---|---2-------2---|
-<span class="font-bold">G</span>|-2-------2-------|-2-------2-----|-0-------0-----|-0-------0-----|
-
-
-<span id="outro" class="font-bold text-paper-accent dark:text-studio-accent">[Outro]</span>  (Slow down on the final repeat and let ring)
-
-   C               F               C (let ring)
-<span class="font-bold">A</span>|-3-------3-------|-0-------0-----|-3~~--------------|
-<span class="font-bold">E</span>|-----0-------0---|-----1-------1-|-0~~--------------|
-<span class="font-bold">C</span>|---0-------0-----|---0-------0---|-0~~--------------|
-<span class="font-bold">G</span>|-0-------0-------|-2-------2-----|-0~~--------------|
-          </div>
-        </article>
-
-        <!-- Copy Toast Notification -->
-        <div id="copyToast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2 rounded-md bg-paper-text dark:bg-studio-text text-paper-bg dark:text-studio-bg font-mono text-xs font-bold shadow-lg">
-          ✓ Raw tablature copied to clipboard
-        </div>
+    <div class="toolbar" role="region" aria-label="Tab controls">
+      <div class="toolbar-group">
+        <button id="fontDown" type="button" title="Decrease tab font size">A-</button>
+        <button id="fontUp" type="button" title="Increase tab font size">A+</button>
       </div>
 
-      <!-- Right Column: Embedded Video + Interactive Chord Diagrams -->
-      <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-20 no-print">
+      <div class="toolbar-group">
+        <button id="scrollToggle" type="button">Auto-Scroll</button>
+        <label class="speed-control" for="scrollSpeed">
+          Slow
+          <input id="scrollSpeed" type="range" min="1" max="10" value="3" />
+          Rapid
+        </label>
+      </div>
 
-        <!-- Embedded YouTube Video Card -->
-        <div class="border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card rounded-md overflow-hidden shadow-sm">
-          <div class="px-4 py-2.5 border-b border-paper-border dark:border-studio-border flex items-center justify-between">
-            <span class="font-mono text-xs font-bold uppercase tracking-wider">Source Video Tab</span>
-            <span class="text-[10px] font-mono text-paper-muted dark:text-studio-muted">YouTube</span>
-          </div>
-          <!-- Responsive 16:9 iframe -->
-          <div class="relative w-full pb-[56.25%] bg-black">
-            <iframe
-              class="absolute inset-0 w-full h-full"
-              src="https://www.youtube.com/embed/7BSMb0X8yGk"
-              title="It's Called: Freefall - Rainbow Kitten Surprise (Ukulele Tabs by Snowdrop Easy Ukulele Tabs)"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen>
-            </iframe>
-          </div>
-          <div class="px-4 py-2.5 text-xs font-mono text-paper-muted dark:text-studio-muted flex items-center justify-between">
-            <span>Snowdrop Easy Ukulele Tabs</span>
-            <a href="http://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer" class="text-paper-accent dark:text-studio-accent hover:underline font-bold">
-              Open ↗
-            </a>
-          </div>
-        </div>
+      <div class="toolbar-spacer"></div>
 
-        <!-- Interactive Chord Diagrams Box -->
-        <div class="border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card rounded-md p-4 shadow-sm">
-          <div class="flex items-center justify-between mb-3 pb-2 border-b border-paper-border dark:border-studio-border">
-            <span class="font-mono text-xs font-bold uppercase tracking-wider">Key Chords (G-C-E-A)</span>
-            <span class="text-[10px] font-mono text-paper-muted dark:text-studio-muted">Click to inspect</span>
-          </div>
-
-          <!-- Chord Selector Buttons -->
-          <div id="chordButtons" class="flex flex-wrap gap-1.5 mb-4">
-            <!-- Populated by JS -->
-          </div>
-
-          <!-- Active Chord Diagram Display -->
-          <div class="flex items-center gap-4 bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border rounded p-3">
-            <div id="chordDiagramSvg" class="shrink-0">
-              <!-- SVG rendered by JS -->
-            </div>
-            <div class="font-mono text-xs space-y-1">
-              <div id="activeChordName" class="text-lg font-bold text-paper-accent dark:text-studio-accent">C</div>
-              <div id="activeChordFrets" class="font-bold">Frets: 0-0-0-3</div>
-              <div id="activeChordDesc" class="text-paper-muted dark:text-studio-muted text-[11px] leading-snug">
-                Ring finger on 3rd fret of A string.
-              </div>
-            </div>
-          </div>
-
-          <!-- Mini All-Chords Overview -->
-          <div class="grid grid-cols-5 gap-1.5 mt-3 text-center font-mono text-[10px]" id="miniChordGrid">
-            <!-- Populated by JS -->
-          </div>
-        </div>
-
-      </aside>
+      <div class="toolbar-group">
+        <button id="themeToggle" type="button">Dark Studio</button>
+        <button id="copyTab" type="button">Copy Raw Tab</button>
+        <button id="printPage" type="button">Print</button>
+      </div>
     </div>
-  </main>
 
-  <footer class="no-print border-t border-paper-border dark:border-studio-border mt-12 py-6 text-center font-mono text-xs text-paper-muted dark:text-studio-muted">
-    ClassicTabs.org — Educational Ukulele Tablature Layout • "It's Called: Freefall" by Rainbow Kitten Surprise
-  </footer>
+    <div class="top-grid">
+      <section class="card video-card">
+        <h2>YouTube Tutorial Reference</h2>
+        <div class="video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/7BSMb0X8yGk"
+            title="Rainbow Kitten Surprise - It's Called: Freefall (Easy Ukulele Tabs Tutorial)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
 
-  <!-- Interactive JavaScript -->
+      <section class="card">
+        <h2>Tab Key &amp; Legend</h2>
+        <ul class="legend-list">
+          <li><span class="badge">G4–A4</span> Bottom line is the G4 string; top line is A4.</li>
+          <li><span class="badge">0</span> Play the open string (no fret pressed).</li>
+          <li><span class="badge">1–12</span> Fret number to press on the indicated string.</li>
+          <li><span class="badge">( )</span> Let the previous note ring out cleanly.</li>
+          <li><span class="badge">│</span> Bar line separating musical measures.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Common Chord Shapes (Click to inspect)</h2>
+      <div class="chords-row" id="chordsRow"></div>
+      <div class="chord-note" id="chordNote">
+        Select a chord diagram above to see the fret numbers (G-C-E-A order).
+      </div>
+    </section>
+
+    <section class="card tab-section">
+      <h2>Tablature</h2>
+      <pre class="tab-pre" id="tabContent"><span class="section-label">[Intro &amp; Follow-Along Note]</span>
+Follow the on-screen fret numbers in the embedded Snowdrop Easy Ukulele Tabs
+video above while using the standard G4-C4-E4-A4 orientation below:
+
+<span class="section-label">[Blank Reference Staff — G4 C4 E4 A4]</span>
+A |--------------------------------|--------------------------------|
+E |--------------------------------|--------------------------------|
+C |--------------------------------|--------------------------------|
+G |--------------------------------|--------------------------------|
+
+<span class="section-label">[Chord Progression Reference]</span>
+  C                Am               F                G
+A |--3----3--------|----------------|----------------|----2----2------|
+E |--0----0--------|----------------|--1----1--------|--3----3--------|
+C |--0----0--------|--0----0--------|--0----0--------|--2----2--------|
+G |--0----0--------|--2----2--------|--2----2--------|--0----0--------|
+
+<span class="section-label">[Quick Strumming Idea]</span>
+  Pattern: D - D U - U D U   (steady, slightly swung feel)
+  Tip: Let notes marked with ( ) ring out between transitions.</pre>
+    </section>
+
+    <footer>
+      Song: <em>It's Called: Freefall</em> by Rainbow Kitten Surprise ·
+      Video tutorial by <a href="https://www.youtube.com/watch?v=7BSMb0X8yGk" target="_blank" rel="noopener noreferrer">Snowdrop Easy Ukulele Tabs</a>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Raw tab copied to clipboard</div>
+
   <script>
-    // =========================================================================
-    // 1. Theme Toggle (Classic Cream Paper vs. Dark Studio Mode)
-    // =========================================================================
-    const themeToggleBtn = document.getElementById('themeToggleBtn');
-    const themeIcon = document.getElementById('themeIcon');
-    const themeLabel = document.getElementById('themeLabel');
-    const htmlEl = document.documentElement;
+    // Chord definitions in G-C-E-A order
+    const chords = [
+      { name: "C",  frets: [0, 0, 0, 3], fingers: "Ring finger on A string, 3rd fret" },
+      { name: "Am", frets: [2, 0, 0, 0], fingers: "Middle finger on G string, 2nd fret" },
+      { name: "F",  frets: [2, 0, 1, 0], fingers: "Index on E(1), Middle on G(2)" },
+      { name: "G",  frets: [0, 2, 3, 2], fingers: "Index on C(2), Middle on A(2), Ring on E(3)" },
+      { name: "Em", frets: [0, 4, 3, 2], fingers: "Index on A(2), Middle on E(3), Ring on C(4)" }
+    ];
 
-    function updateThemeUI() {
-      const isDark = htmlEl.classList.contains('dark');
-      themeIcon.textContent = isDark ? '☀️' : '🌙';
-      themeLabel.textContent = isDark ? 'Paper' : 'Dark';
-    }
+    function buildChordSVG(frets) {
+      const w = 72;
+      const h = 84;
+      const padX = 12;
+      const padY = 14;
+      const stringGap = (w - padX * 2) / 3;
+      const fretGap = (h - padY * 2) / 4;
 
-    themeToggleBtn.addEventListener('click', () => {
-      htmlEl.classList.toggle('dark');
-      updateThemeUI();
-      renderChordDiagram(currentChord); // re-render SVG colors if needed
-    });
-
-    // =========================================================================
-    // 2. Font Size Controls (+/-)
-    // =========================================================================
-    let currentFontSize = 14;
-    const minFontSize = 10;
-    const maxFontSize = 22;
-    const tabContent = document.getElementById('tabContent');
-    const fontSizeDisplay = document.getElementById('fontSizeDisplay');
-
-    document.getElementById('fontIncBtn').addEventListener('click', () => {
-      if (currentFontSize < maxFontSize) {
-        currentFontSize += 1;
-        tabContent.style.fontSize = currentFontSize + 'px';
-        fontSizeDisplay.textContent = currentFontSize + 'px';
+      let lines = "";
+      // Horizontal fret lines (nut thicker)
+      for (let f = 0; f <= 4; f++) {
+        const y = padY + f * fretGap;
+        const sw = f === 0 ? 3.5 : 1.2;
+        lines += `<line x1="${padX}" y1="${y}" x2="${w - padX}" y2="${y}" stroke="currentColor" stroke-width="${sw}" />`;
       }
-    });
-
-    document.getElementById('fontDecBtn').addEventListener('click', () => {
-      if (currentFontSize > minFontSize) {
-        currentFontSize -= 1;
-        tabContent.style.fontSize = currentFontSize + 'px';
-        fontSizeDisplay.textContent = currentFontSize + 'px';
+      // Vertical strings
+      for (let s = 0; s < 4; s++) {
+        const x = padX + s * stringGap;
+        lines += `<line x1="${x}" y1="${padY}" x2="${x}" y2="${h - padY}" stroke="currentColor" stroke-width="1.2" opacity="0.85" />`;
       }
-    });
-
-    // =========================================================================
-    // 3. Auto-Scroll with Speed Slider
-    // =========================================================================
-    let isScrolling = false;
-    let scrollTimer = null;
-    const autoScrollBtn = document.getElementById('autoScrollBtn');
-    const scrollIcon = document.getElementById('scrollIcon');
-    const scrollText = document.getElementById('scrollText');
-    const scrollSpeedInput = document.getElementById('scrollSpeed');
-    const scrollSpeedLabel = document.getElementById('scrollSpeedLabel');
-
-    const speedLabels = { 1: 'Slow', 2: 'Medium', 3: 'Steady', 4: 'Fast', 5: 'Rapid' };
-    const speedPixels = { 1: 0.5, 2: 1, 3: 1.8, 4: 2.8, 5: 4 };
-
-    function updateSpeedLabel() {
-      scrollSpeedLabel.textContent = speedLabels[scrollSpeedInput.value] || 'Medium';
-    }
-    scrollSpeedInput.addEventListener('input', updateSpeedLabel);
-
-    function startScrolling() {
-      isScrolling = true;
-      scrollIcon.textContent = '⏸';
-      scrollText.textContent = 'Pause';
-      scrollTimer = setInterval(() => {
-        const step = speedPixels[scrollSpeedInput.value] || 1;
-        window.scrollBy(0, step);
-        // Stop automatically when reaching the bottom of the page
-        if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 2) {
-          stopScrolling();
+      // Dots / open markers
+      frets.forEach((fret, s) => {
+        const x = padX + s * stringGap;
+        if (fret === 0) {
+          lines += `<circle cx="${x}" cy="${padY - 7}" r="3" fill="none" stroke="currentColor" stroke-width="1.2" />`;
+        } else {
+          const y = padY + (fret - 0.5) * fretGap;
+          lines += `<circle cx="${x}" cy="${y}" r="4.8" fill="var(--accent)" />`;
         }
-      }, 30);
+      });
+
+      return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${lines}</svg>`;
     }
 
-    function stopScrolling() {
-      isScrolling = false;
-      scrollIcon.textContent = '▶';
-      scrollText.textContent = 'Auto-Scroll';
+    const chordsRow = document.getElementById("chordsRow");
+    const chordNote = document.getElementById("chordNote");
+
+    chords.forEach((chord) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chord-btn";
+      btn.innerHTML = `<div class="chord-name">${chord.name}</div>${buildChordSVG(chord.frets)}`;
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chord-btn").forEach((b) => b.classList.remove("selected"));
+        btn.classList.add("selected");
+        chordNote.textContent = `${chord.name} — Frets (G-C-E-A): ${chord.frets.join("-")} · ${chord.fingers}`;
+      });
+      chordsRow.appendChild(btn);
+    });
+
+    // Font size controls
+    const tabContent = document.getElementById("tabContent");
+    let fontSize = 15;
+    document.getElementById("fontDown").addEventListener("click", () => {
+      fontSize = Math.max(11, fontSize - 1);
+      tabContent.style.fontSize = fontSize + "px";
+    });
+    document.getElementById("fontUp").addEventListener("click", () => {
+      fontSize = Math.min(24, fontSize + 1);
+      tabContent.style.fontSize = fontSize + "px";
+    });
+
+    // Theme toggle
+    const root = document.documentElement;
+    const themeToggle = document.getElementById("themeToggle");
+    themeToggle.addEventListener("click", () => {
+      const isDark = root.getAttribute("data-theme") === "dark";
+      root.setAttribute("data-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Studio" : "Paper Theme";
+    });
+
+    // Auto-scroll
+    let scrolling = false;
+    let scrollTimer = null;
+    const scrollToggle = document.getElementById("scrollToggle");
+    const scrollSpeed = document.getElementById("scrollSpeed");
+
+    function startScroll() {
+      stopScroll();
+      const speedVal = Number(scrollSpeed.value);
+      scrollTimer = setInterval(() => {
+        window.scrollBy(0, speedVal * 0.45);
+      }, 24);
+    }
+
+    function stopScroll() {
       if (scrollTimer) {
         clearInterval(scrollTimer);
         scrollTimer = null;
       }
     }
 
-    autoScrollBtn.addEventListener('click', () => {
-      if (isScrolling) stopScrolling();
-      else startScrolling();
+    scrollToggle.addEventListener("click", () => {
+      scrolling = !scrolling;
+      scrollToggle.classList.toggle("active", scrolling);
+      scrollToggle.textContent = scrolling ? "Pause Scroll" : "Auto-Scroll";
+      if (scrolling) startScroll();
+      else stopScroll();
     });
 
-    // =========================================================================
-    // 4. Copy Raw Tab to Clipboard (iFrame-safe)
-    // =========================================================================
-    const copyTabBtn = document.getElementById('copyTabBtn');
-    const copyToast = document.getElementById('copyToast');
+    scrollSpeed.addEventListener("input", () => {
+      if (scrolling) startScroll();
+    });
 
-    copyTabBtn.addEventListener('click', () => {
-      const rawText = tabContent.innerText;
-      const textarea = document.createElement('textarea');
-      textarea.value = rawText;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
+    // Copy raw tab
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
+    document.getElementById("copyTab").addEventListener("click", async () => {
       try {
-        document.execCommand('copy');
-        copyToast.classList.remove('hidden');
-        setTimeout(() => copyToast.classList.add('hidden'), 2200);
-      } catch (err) {
-        console.error('Copy failed', err);
+        await navigator.clipboard.writeText(tabContent.innerText);
+        showToast("Raw tab copied to clipboard");
+      } catch {
+        showToast("Could not copy automatically");
       }
-      document.body.removeChild(textarea);
     });
 
-    // =========================================================================
-    // 5. Interactive Ukulele Chord Diagrams (G-C-E-A)
-    // =========================================================================
-    const chordsData = {
-      'C':  { frets: [0, 0, 0, 3], desc: 'Ring finger on 3rd fret of A string.' },
-      'Am': { frets: [2, 0, 0, 0], desc: 'Middle finger on 2nd fret of G string.' },
-      'F':  { frets: [2, 0, 1, 0], desc: 'Index on E1, middle on G2.' },
-      'G':  { frets: [0, 2, 3, 2], desc: 'Classic G triangle on C2, A2, E3.' },
-      'Em': { frets: [0, 4, 3, 2], desc: 'Diagonal stair-step: A2, E3, C4.' }
-    };
-
-    let currentChord = 'C';
-    const chordButtonsEl = document.getElementById('chordButtons');
-    const miniChordGridEl = document.getElementById('miniChordGrid');
-    const chordDiagramSvgEl = document.getElementById('chordDiagramSvg');
-    const activeChordNameEl = document.getElementById('activeChordName');
-    const activeChordFretsEl = document.getElementById('activeChordFrets');
-    const activeChordDescEl = document.getElementById('activeChordDesc');
-
-    function buildChordSvg(frets, size = 'lg') {
-      const isDark = htmlEl.classList.contains('dark');
-      const strokeColor = isDark ? '#a8a29e' : '#57534e';
-      const dotColor = isDark ? '#f59e0b' : '#b45309';
-      const nutColor = isDark ? '#e7e5e4' : '#1c1917';
-      const textColor = isDark ? '#e7e5e4' : '#1c1917';
-
-      const w = size === 'lg' ? 88 : 48;
-      const h = size === 'lg' ? 104 : 56;
-      const startX = size === 'lg' ? 14 : 6;
-      const startY = size === 'lg' ? 22 : 10;
-      const colGap = size === 'lg' ? 20 : 12;
-      const rowGap = size === 'lg' ? 18 : 10;
-      const numFrets = 4;
-
-      let svg = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">`;
-
-      // String labels (G C E A) on large view
-      if (size === 'lg') {
-        const labels = ['G', 'C', 'E', 'A'];
-        labels.forEach((lbl, i) => {
-          const x = startX + i * colGap;
-          svg += `<text x="${x}" y="12" font-family="Courier Prime, monospace" font-size="10" font-weight="bold" text-anchor="middle" fill="${textColor}">${lbl}</text>`;
-        });
-      }
-
-      // Vertical strings
-      for (let i = 0; i < 4; i++) {
-        const x = startX + i * colGap;
-        svg += `<line x1="${x}" y1="${startY}" x2="${x}" y2="${startY + numFrets * rowGap}" stroke="${strokeColor}" stroke-width="${size === 'lg' ? 1.5 : 1}" />`;
-      }
-
-      // Horizontal frets + nut
-      for (let j = 0; j <= numFrets; j++) {
-        const y = startY + j * rowGap;
-        const sw = j === 0 ? (size === 'lg' ? 3.5 : 2.2) : (size === 'lg' ? 1.2 : 0.8);
-        const col = j === 0 ? nutColor : strokeColor;
-        svg += `<line x1="${startX}" y1="${y}" x2="${startX + 3 * colGap}" y2="${y}" stroke="${col}" stroke-width="${sw}" />`;
-      }
-
-      // Finger dots & open circles
-      frets.forEach((fret, i) => {
-        const x = startX + i * colGap;
-        if (fret === 0) {
-          if (size === 'lg') {
-            svg += `<circle cx="${x}" cy="${startY - 5}" r="2.5" fill="none" stroke="${strokeColor}" stroke-width="1.2" />`;
-          }
-        } else {
-          const y = startY + (fret - 0.5) * rowGap;
-          const r = size === 'lg' ? 6 : 3.2;
-          svg += `<circle cx="${x}" cy="${y}" r="${r}" fill="${dotColor}" />`;
-        }
-      });
-
-      svg += `</svg>`;
-      return svg;
-    }
-
-    function renderChordDiagram(chordName) {
-      currentChord = chordName;
-      const data = chordsData[chordName];
-      activeChordNameEl.textContent = chordName;
-      activeChordFretsEl.textContent = `Frets: ${data.frets.join('-')}`;
-      activeChordDescEl.textContent = data.desc;
-      chordDiagramSvgEl.innerHTML = buildChordSvg(data.frets, 'lg');
-
-      // Update active button styling
-      Array.from(chordButtonsEl.children).forEach(btn => {
-        const isActive = btn.dataset.chord === chordName;
-        btn.className = isActive
-          ? 'px-2.5 py-1 rounded text-xs font-mono font-bold bg-paper-accent dark:bg-studio-accent text-white dark:text-black border border-transparent transition'
-          : 'px-2.5 py-1 rounded text-xs font-mono font-bold bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent transition';
-      });
-    }
-
-    function initChords() {
-      Object.keys(chordsData).forEach(name => {
-        // Button
-        const btn = document.createElement('button');
-        btn.textContent = name;
-        btn.dataset.chord = name;
-        btn.addEventListener('click', () => renderChordDiagram(name));
-        chordButtonsEl.appendChild(btn);
-
-        // Mini diagram card
-        const mini = document.createElement('button');
-        mini.className = 'p-1 rounded bg-paper-bg dark:bg-studio-bg border border-paper-border dark:border-studio-border hover:border-paper-accent dark:hover:border-studio-accent flex flex-col items-center transition';
-        mini.innerHTML = `<span class="font-bold mb-0.5">${name}</span>${buildChordSvg(chordsData[name].frets, 'sm')}`;
-        mini.addEventListener('click', () => renderChordDiagram(name));
-        miniChordGridEl.appendChild(mini);
-      });
-
-      renderChordDiagram('C');
-    }
-
-    // Initialize on load
-    initChords();
+    // Print
+    document.getElementById("printPage").addEventListener("click", () => window.print());
   </script>
 </body>
 </html>
